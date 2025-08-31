@@ -1,0 +1,3 @@
+[submodule "src/ui_kit"]
+	path = src/ui_kit
+	url = https://github.com/sayns-wq/ChronosPro-UI_kit.git
