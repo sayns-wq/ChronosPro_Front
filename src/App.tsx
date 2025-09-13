@@ -4,7 +4,7 @@ import MainLayout from "./layouts/mainLayout/MainLayout";
 function App() {
   return (
     <div>
-      <MainLayout></MainLayout>
+      <MainLayout />
     </div>
   );
 }
